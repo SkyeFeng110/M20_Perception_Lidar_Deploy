@@ -1,0 +1,33 @@
+{
+  "base_in_lio_xyz_m": [
+    -0.0632,
+    0.0268,
+    0.0435
+  ],
+  "calibration_evidence": "evidence/policy_resume_20261016/fragment_gos_deploy/frame_confirmation.json",
+  "contract": "v11_signed_edges_v2",
+  "extrinsic_verified": false,
+  "flat_verified": false,
+  "frame": "gos_odom",
+  "height_verified": false,
+  "offset_note": "Base mounting origin expressed in already-base-axis-aligned IMU coordinates: minus user-measured IMU position in base. Coupled to GOS lio.extrinsic.lidar_imu for driver-merged base-frame cloud. Static geometry verified; physical motion and production commissioning remain unverified.",
+  "pair_basis": "registration_criteria.json max_pair_stamp_delta_s",
+  "physical_measurements": "physical_measurements.json",
+  "pose_pair_delta_s": 0.02,
+  "publish_period_s": 0.02,
+  "registered_scan_min_period_s": 0.08,
+  "source_timeout_s": 0.3,
+  "stair_hold_s": 0.2,
+  "status": "uncommissioned_candidate",
+  "timeout_basis": "AOS R7 dds_interface.hpp v11_timeout_seconds_; real_v11_heightmap_observation_bridge.cpp kMapTimeoutSeconds",
+  "timing_optimized": true,
+  "timing_trace": true,
+  "tracker_basis": "latest coherent accepted tuple; monotonic 200ms hold capped by original source age",
+  "wire_schema": 2,
+  "point_memory": {
+    "enabled": true,
+    "mode": "model_height_grid_world_history",
+    "history_seconds": 2.0,
+    "epoch_basis": "single pinned registration publisher for one process lifetime; publisher or coordinate identity failure resets cache"
+  }
+}

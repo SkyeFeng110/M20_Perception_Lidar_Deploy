@@ -1,0 +1,9 @@
+{
+  "contract": "v11_signed_edges_v2",
+  "minimum_rise_m": 0.048,
+  "maximum_rise_m": 0.232,
+  "minimum_distance_m": 0.02,
+  "maximum_first_distance_m": 1.2,
+  "minimum_separation_m": 0.15,
+  "basis": "frozen 35300 signed-edge PacketGate; semantic conversion only"
+}

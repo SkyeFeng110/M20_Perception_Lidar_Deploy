@@ -1,0 +1,15 @@
+{
+  "support_window_m": 0.22,
+  "support_gap_m": 0.04,
+  "half_width_m": 0.3,
+  "minimum_x_span_m": 0.075,
+  "minimum_y_span_m": 0.25,
+  "minimum_points": 12,
+  "plane_residual_m": 0.02,
+  "maximum_tread_slope": 0.2,
+  "minimum_face_height_fraction": 0.5,
+  "maximum_face_z_slope": 0.35,
+  "maximum_face_y_slope_difference": 0.25,
+  "minimum_intersection_denominator": 0.5,
+  "current_support_geometry": true
+}

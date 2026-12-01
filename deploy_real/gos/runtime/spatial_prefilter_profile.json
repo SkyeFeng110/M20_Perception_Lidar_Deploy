@@ -1,0 +1,21 @@
+{
+  "mode": "gravity_aligned_front_originals",
+  "base_in_lio_xyz_m": [
+    -0.0632,
+    0.0268,
+    0.0435
+  ],
+  "front_roi_x_min_m": -0.15,
+  "front_roi_x_max_m": 1.9,
+  "front_roi_half_width_m": 0.65,
+  "imu_z_min_m": -2.5,
+  "imu_z_max_m": 1.5,
+  "selection": "all_original_points_in_input_order",
+  "scope": "registered_scan_transport_only; yaw-aligned base xy and gravity-aligned IMU z; no extra voxel; preserves existing SuperLIO output density",
+  "current_support": {
+    "enabled": true,
+    "min_x_m": -1.9,
+    "max_x_m": 1.9,
+    "half_width_m": 0.65
+  }
+}

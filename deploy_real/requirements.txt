@@ -1,0 +1,6 @@
+# PC-side model verification only; board control uses native C++ and ROS Foxy.
+numpy
+torch
+onnx
+onnxruntime
+PyYAML

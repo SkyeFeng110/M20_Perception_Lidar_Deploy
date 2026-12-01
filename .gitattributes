@@ -1,0 +1,12 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.h text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.xml text eol=lf
+deploy_mujoco/assets/m20/mjcf/M20.xml -text
+deploy_real/aos/src/M20_sdk_deploy/third_party/eigen/Eigen/src/Core/arch/AVX512/PacketMathFP16.h -text

@@ -1,0 +1,9 @@
+{
+ "scope":"GOS direct raw /LIDAR/POINTS plus /IMU; local Super-LIO registration and single robot perception; no NX cloud/odom input, motor output, or vendor changes",
+ "resources":{"available_mib_snapshot":13876,"lio_address_space_gib":4,"perception_address_space_gib_each":2,"cpu_cores":[4,5],"omp_threads":1,"build_jobs":1},
+ "registration":{"warmup_seconds":15,"measurement_seconds":30,"min_matched_pairs":100,"max_pair_stamp_delta_s":0.02,"frame":"gos_odom","max_scan_age_s":1.0,"require":"KF and map initialization in log; finite/unit orientation; nonempty aligned cloud; consecutive pose jumps below 0.3m/15deg; local map input not NX; finite selected points"},
+ "quality":{"require":"stationary residual p95 point-to-local-cloud <=0.15m under bounded sampling; no unapproved robot motion; motion/long duration accuracy explicitly unverified"},
+ "perception":{"require":"actual installed estimator and surface nodes alive; processed debug cloud messages after local matched inputs; isolated world-to-gos_odom frame alias applied to both cloud and odometry"},
+ "negative":{"require":"no odometry or stale pair -> no downstream publication"},
+ "activation":"Only choose local source after above gate passes; old NX tool remains explicit fallback, never automatic mixed source"
+}

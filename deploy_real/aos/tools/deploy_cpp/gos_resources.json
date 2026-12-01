@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "roles": {
+    "registration": {"cpus": [4, 5, 6, 7], "nice": -10},
+    "reader": {"cpus": [4, 5, 6, 7], "nice": -10},
+    "sender": {"cpus": [4, 5, 6, 7], "nice": -10},
+    "lio": {"cpus": [4, 5, 6, 7], "nice": -10}
+  },
+  "quiet_units": ["cups.path", "cups.socket", "cups-browsed.service", "cups.service", "colord.service", "fwupd.service", "whoopsie.service", "kerneloops.service", "gdm.service"]
+}

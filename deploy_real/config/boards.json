@@ -1,0 +1,26 @@
+{
+  "robot": "1515",
+  "aos": {
+    "username": "user",
+    "address": "10.21.31.103",
+    "reachable_address": "10.21.41.1",
+    "known_host_alias": "10.21.31.103",
+    "serial": "4c7428ea7d51f4b",
+    "mac": "00:e0:9a:4a:ff:8d"
+  },
+  "gos": {
+    "username": "user",
+    "address": "10.21.31.104",
+    "via": "aos",
+    "serial": "6a3df90cc64ca70b",
+    "mac": "46:40:20:07:09:44"
+  },
+  "credentials_stored": false,
+  "network": {
+    "sensor_interface": "eth0",
+    "board_interface": "eth2",
+    "gos_interface": "eth0",
+    "lidar_address": "10.21.33.201",
+    "lidar_mac": "08:48:57:19:f4:be"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "actor_equivalence_passed": true,
+  "execution_adapter_verified": false,
+  "controller_started": false,
+  "ready_for_motor_control": false,
+  "pending": "FlatReachPositionAction and executed_last_action source implementation",
+  "checkpoint_iteration": 70395,
+  "checkpoint_sha256": "efafb7e5e17d2208e148d346a02ccac65bb6444595e5774cca29ace1bf83084f",
+  "deployment_sha256": "fe9050297f9da7e2507200148da9dd12049476713ccdf64bcdd38c74e2aad9de",
+  "actor_tensors_exact": 8,
+  "training_config_sha256": {
+    "env.yaml": "6eddecea5afaf96bedc62f5bd9e0d4cd7cd0282d251801ee6ebc0ff07ffc65a6",
+    "agent.yaml": "c9f987a1fcc7450d7f808309df609b20e7db4c532e677cd413e9ee8d59395cb5"
+  },
+  "configuration_origin": "/home/arcus/deeprobotics_m20_rl/M20_Perception_Lidar_RL/mujoco_validation/train_models/params_70395",
+  "policy_metadata": {
+    "checkpoint": "/home/arcus/deeprobotics_m20_rl/M20_Perception_Lidar_RL/mujoco_validation/train_models/params_70395/model_70395_flat_high_speed.pt",
+    "checkpoint_sha256": "efafb7e5e17d2208e148d346a02ccac65bb6444595e5774cca29ace1bf83084f",
+    "config_path": "/home/arcus/deeprobotics_m20_rl/M20_Perception_Lidar_RL/mujoco_validation/train_models/params_70395/env.yaml",
+    "agent_path": "/home/arcus/deeprobotics_m20_rl/M20_Perception_Lidar_RL/mujoco_validation/train_models/params_70395/agent.yaml",
+    "config_resolution": "explicit",
+    "config_source_checkpoint": null,
+    "config_sha256": "6eddecea5afaf96bedc62f5bd9e0d4cd7cd0282d251801ee6ebc0ff07ffc65a6",
+    "agent_sha256": "c9f987a1fcc7450d7f808309df609b20e7db4c532e677cd413e9ee8d59395cb5",
+    "iteration": 70395,
+    "actor_dimensions": [
+      63,
+      512,
+      256,
+      128,
+      16
+    ],
+    "feature_contract": "v11_signed_edges_v2",
+    "joint_names": [
+      "fl_hipx_joint",
+      "fl_hipy_joint",
+      "fl_knee_joint",
+      "fr_hipx_joint",
+      "fr_hipy_joint",
+      "fr_knee_joint",
+      "hl_hipx_joint",
+      "hl_hipy_joint",
+      "hl_knee_joint",
+      "hr_hipx_joint",
+      "hr_hipy_joint",
+      "hr_knee_joint",
+      "fl_wheel_joint",
+      "fr_wheel_joint",
+      "hl_wheel_joint",
+      "hr_wheel_joint"
+    ],
+    "default_joint_pos": [
+      0.0,
+      -0.6000000238418579,
+      1.0,
+      0.0,
+      -0.6000000238418579,
+      1.0,
+      0.0,
+      0.6000000238418579,
+      -1.0,
+      0.0,
+      0.6000000238418579,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "action_scale": [
+      0.125,
+      0.25,
+      0.25,
+      0.125,
+      0.25,
+      0.25,
+      0.125,
+      0.25,
+      0.25,
+      0.125,
+      0.25,
+      0.25,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "policy_period": 0.02,
+    "leg_target_limits_rad": [
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ]
+    ],
+    "action_history_function": "executed_last_action",
+    "kp": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "kd": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      0.6000000238418579,
+      0.6000000238418579,
+      0.6000000238418579,
+      0.6000000238418579
+    ],
+    "effort_limit": [
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      76.4,
+      21.6,
+      21.6,
+      21.6,
+      21.6
+    ],
+    "armature": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.00243216,
+      0.00243216,
+      0.00243216,
+      0.00243216
+    ],
+    "critic_used": false
+  },
+  "random_samples": 384,
+  "random_max_absolute_error": 0.000152587890625,
+  "replay_samples": 6730,
+  "replay_max_absolute_error": 5.7220458984375e-06,
+  "replay_sha256": "897a3d11d3ca1772c65dd7708b541be0495dd8214873903329ffded99b6f8839",
+  "native_rebuild_required": true,
+  "requested_forward_full_stick_m_s": 1.2,
+  "motor_commands": 0
+}

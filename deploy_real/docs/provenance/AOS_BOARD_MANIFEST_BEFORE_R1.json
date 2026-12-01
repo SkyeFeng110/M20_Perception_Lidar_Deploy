@@ -1,0 +1,265 @@
+{
+  "aos_elf_sha256": "3ac3be2dfadf650996efe6575881ca08897a34754d7a283a29b6f44866ac5367",
+  "aos_support_stop_strategy_changed": false,
+  "base_release": "/home/user/m20_native_releases/model70395_native120_1515_20261130/releases/aos70395_native120",
+  "baseline_source_sha256": {
+    "run_policy/m20_policy_runner.hpp": "df46d341fc714f426ac0bd5c4d441075f49052c214534b4a3ffa83bdac30bdc6",
+    "scripts/policy_alignment_check.cpp": "0d68b29c301df5a937cfbe1eb7ac0483a5876f01ec7ff316a787c3931e8cddc1",
+    "scripts/policy_smoke_test.cpp": "718ebd2dbfe822c08c8398fa98851c3c0ca8692d4ae733b9a47bb7309f628bed",
+    "state_machine/quadruped_wheel/standup_state.hpp": "0c5df2b05e8d07f9adfe12f9af2b1c5b665efc9890530110d529b997bf297597"
+  },
+  "binary_reused_from_51398_r1_fix": false,
+  "build_legacy_v11_bridges": false,
+  "checkpoint_iteration": 70395,
+  "checkpoint_sha256": "efafb7e5e17d2208e148d346a02ccac65bb6444595e5774cca29ace1bf83084f",
+  "commissioning_changed_at_packaging": false,
+  "control_revision": "R7",
+  "control_started_at_packaging": false,
+  "controller_started": true,
+  "custom_controller_started": true,
+  "deployment_implementation": "cpp",
+  "execution_contract": "supplied FlatReachPositionAction and executed_last_action",
+  "execution_contract_unchanged": false,
+  "explicit_receiver_reset": true,
+  "feature_contract": "v11_signed_edges_v2",
+  "gamepad_transport": "passive",
+  "gos_dds_profile": "gos_transport.xml",
+  "gos_only_control": true,
+  "hardware_locomotion_validation": "not_performed",
+  "inference_host": "AOS",
+  "joint_guard_migration": false,
+  "launch_readiness": "speed 1.5 running after native preflight",
+  "native_rebuild_required": false,
+  "nx_role": "ssh_jump_only",
+  "observation_source": "staircase",
+  "observation_topic": "/M20_V11_STAIRCASE_PACKET",
+  "observation_transport": "FastDDS",
+  "offline_validation_complete": true,
+  "original_candidate_training_configuration_available": true,
+  "patch_sha256": "d3d40d0e741b589121556f309e8b91914969fc345b69b145a9d9acd6171700f9",
+  "policy_sha256": "fe9050297f9da7e2507200148da9dd12049476713ccdf64bcdd38c74e2aad9de",
+  "r1_idle_transition_fix": "idle_state LieDown target routes to original liedown_state",
+  "r1_regression_cases": {
+    "gamepad_parse_test": "pass",
+    "idle_lie_key": "pass",
+    "rl_lie_key": "pass"
+  },
+  "safety_implementation": "1516_archive_preserved",
+  "source_changes_scope": "70395 supplied default pose and FlatReach adapter; gamepad forward 1.2m/s",
+  "source_machine": "external quiet-training 70395 with operator-selected current 1515 89698 execution configuration",
+  "source_overlay_baseline_sha256": {
+    "src/M20_sdk_deploy/CMakeLists.txt": "0e15ead6c7cb8e38aa73cbafab1d08c10f9ceffeaa74761c3596db62815629ed",
+    "src/M20_sdk_deploy/run_policy/m20_policy_runner.hpp": "d8383a4c0761939f586c9c942a2db59dc533859eb34ca41d503ce0faed32cf1c",
+    "src/M20_sdk_deploy/scripts/policy_alignment_check.cpp": "fd4851d2ea20ae48eb75bc4d179f7b4906372dacedea2f97e99cb0922040c211"
+  },
+  "source_overlay_sha256": {
+    "src/M20_sdk_deploy/CMakeLists.txt": "ae9f3e95d83e381d951db4e053fb3e4ab94eec3eaf1b88971567a816132a11ea",
+    "src/M20_sdk_deploy/run_policy/m20_policy_runner.hpp": "963fb30c71b695b8f6225806c2e87db2528ab8a1ab25a83575a45a03a17d36ce",
+    "src/M20_sdk_deploy/run_policy/trained_target_limits_57298.hpp": "77d6c0d869ba8e9f6a5e5800da590717b9b7fbb143c3d9baa052928e3270dc0f",
+    "src/M20_sdk_deploy/scripts/native_contract_replay.cpp": "e83d4b31f6daad756edf3623bd1aadd273ead9847bc71cac820eab91b30ebbcf",
+    "src/M20_sdk_deploy/scripts/policy_alignment_check.cpp": "cb6afb075938b0ff34dfb1dd3bd4ad31ecb194018a5d4375bcb8d3f419e8d185",
+    "src/M20_sdk_deploy/scripts/trained_target_limits_test.cpp": "d0b209205e0a8d36bec168656026a581b2f844333bb6405ebd2297923523684f"
+  },
+  "source_policy": "/home/user/m20_native_releases/model70395_native120_1515_20261130/models/70395_native120/model_70395_flat_high_speed.pt",
+  "source_root": "/var/opt/robot/data/m20_custom_evidence/current35300_20261113_r2recover",
+  "source_snapshot": "RELEASE_SHA256SUMS",
+  "target": "AOS ROS Foxy native build",
+  "training_config_sha256": {
+    "env.yaml": "6eddecea5afaf96bedc62f5bd9e0d4cd7cd0282d251801ee6ebc0ff07ffc65a6",
+    "agent.yaml": "c9f987a1fcc7450d7f808309df609b20e7db4c532e677cd413e9ee8d59395cb5"
+  },
+  "weights_only_update": false,
+  "wheel_target_limits_rad_s": [
+    -100.0,
+    100.0
+  ],
+  "gamepad_max_forward_m_s": 1.5,
+  "gamepad_forward_half_stick_m_s": 0.75,
+  "gamepad_reverse_measured_full_stick_m_s": -0.49,
+  "gamepad_max_side_m_s": 0.5,
+  "gamepad_max_yaw_rad_s": 0.6,
+  "gamepad_speed_source_edits": {
+    "interface/user_command/gamepad_speed_mapping.hpp": {
+      "before_sha256": "d7bb258cde16af2e407f574c1c3f74d526530bef8bb3d66fb129b2dca4641884",
+      "after_sha256": "b9a384d2bc3ee293d7a56373da02753903c3874f2e4a7bd7a35f1cea299cc7fa"
+    },
+    "scripts/gamepad_parse_test.cpp": {
+      "before_sha256": "788060bfb9ecf7f531e54c8ab8e9c672932a6a9c45901ce9c767414b3b7524c9",
+      "after_sha256": "fec4ab1c3674000502e0310f64250de586d8c19ca7c730dd900f151190fccf21"
+    }
+  },
+  "configuration_origin": "supplied params_70395 env.yaml and agent.yaml",
+  "ready_for_manual_launch": false,
+  "ready_for_motor_control": false,
+  "execution_adapter_verified": true,
+  "wheel_zero_command_stop": false,
+  "wheel_history": "raw clipped policy action",
+  "custom_action_source_sha256": {
+    "flat_reach.py": "44627130ca2bae167112273073820f9565df7f552884f1ff5161359e111e9b2c",
+    "flat_reach_action.py": "76deef7ce2adb6076ff5cc7fb1b9c8adf2be18d7f6ffafbabfa492b257a1cab5"
+  },
+  "history_convention": "executed leg action plus raw wheel action from supplied YAML",
+  "gos_workspace": "/home/user/m20_native_releases/perception70395_roi_grace2_1515_20261201",
+  "native120_source_edits": {
+    "interface/user_command/gamepad_speed_mapping.hpp": {
+      "before_sha256": "d7bb258cde16af2e407f574c1c3f74d526530bef8bb3d66fb129b2dca4641884",
+      "after_sha256": "b9a384d2bc3ee293d7a56373da02753903c3874f2e4a7bd7a35f1cea299cc7fa"
+    },
+    "scripts/gamepad_parse_test.cpp": {
+      "before_sha256": "788060bfb9ecf7f531e54c8ab8e9c672932a6a9c45901ce9c767414b3b7524c9",
+      "after_sha256": "fec4ab1c3674000502e0310f64250de586d8c19ca7c730dd900f151190fccf21"
+    },
+    "run_policy/staircase_packet.hpp": {
+      "before_sha256": "92a333a2e65b73d9c0954dc34540d2934d5f2f86e0997b77dad22dce2609bda0",
+      "after_sha256": "d6eb243b802e8c249c4119b0d815ce783622f788be5aabeeb1ce34a23cec0138"
+    },
+    "run_policy/v11_observation_bundle.hpp": {
+      "before_sha256": "546e9e1ed5a3ec214059533fd454ec7fc7bcc562cbd14f6fd1e8237065d06f37",
+      "after_sha256": "a22380555936e55ebf3aa55f4df481d30d787ca5c643158894e8f8318089d82a"
+    },
+    "run_policy/v11_observation_store.hpp": {
+      "before_sha256": "7526595e3e8e941803fee57bc899b43e14079b3b015f14b6d61153012aeb0d5d",
+      "after_sha256": "37d474a9a363886601406b16329ee06f46bfa1b6d7dfa5d1dba86c7bb467df43"
+    },
+    "include/types/common_types.h": {
+      "before_sha256": "68150731db66798d11988d3888d23de0d7a714adb2ca011a6da5fdc51b5e9d07",
+      "after_sha256": "74a9fc52c8a12b05a013e9a07f2a006413b45917b023dbbae93c0ecf1e0139b8"
+    },
+    "interface/robot/robot_interface.h": {
+      "before_sha256": "7e7cb4393bfa8a24798a58cd527ea06e0efa5355f451a4d5d7303bc2affa5e15",
+      "after_sha256": "2adf633ae9f10f167bf4af1b8bb9b74d269288618520e2f0df254f01f484486e"
+    },
+    "interface/robot/hardware/dds_interface.hpp": {
+      "before_sha256": "6c6b06c8f6ebcfd4c46130bcc54f2b5f3bc6ff52e08b7aef66e51427da28c746",
+      "after_sha256": "7cec7a446aa2bc79ae4cace43da759e411328c48435c24608e1579b9d4c08753"
+    },
+    "run_policy/v11_source_identity.hpp": {
+      "before_sha256": "d28ae2e9e292850211b3608d74c0bac9d01edeb4cd84cf4e249ce033854aec74",
+      "after_sha256": "ca3f6525fc07892a83becd48f43fd7449afee32cd946814d3e1363727fd28245"
+    },
+    "run_policy/policy_alignment_trace.hpp": {
+      "before_sha256": "ae78d2d03517a37cc44c51bce6677d95d8902a454c1a5268f61911ce96ece3b3",
+      "after_sha256": "aba786fc55bb6da5fd8a40856bb7d21d144dfd8ccbdafbbce4df4c9031461996"
+    },
+    "run_policy/m20_policy_runner.hpp": {
+      "before_sha256": "963fb30c71b695b8f6225806c2e87db2528ab8a1ab25a83575a45a03a17d36ce",
+      "after_sha256": "b44db43a48e7031d66f67a4f095cfed2c8d0b63e0efa1294c690e8472755af72"
+    },
+    "scripts/policy_alignment_check.cpp": {
+      "before_sha256": "cb6afb075938b0ff34dfb1dd3bd4ad31ecb194018a5d4375bcb8d3f419e8d185",
+      "after_sha256": "1bd4621361deb87524434adf61733b1f3a9cceb61fc59cb592066b6b4505bd90"
+    },
+    "scripts/staircase_observation_probe.cpp": {
+      "before_sha256": "0858b66b14cdfeead4fcc0af66ba3ef5a5148c8549a06f67ed76ec439d37737a",
+      "after_sha256": "b6965590faa0f12b714987dd15ca4be5d7b4a42363b10667f58b7cd81a0ed2a9"
+    },
+    "scripts/native_contract_replay.cpp": {
+      "before_sha256": "e83d4b31f6daad756edf3623bd1aadd273ead9847bc71cac820eab91b30ebbcf",
+      "after_sha256": "b0b4ae32b58dd23c5d85f853178214249ecc9f5dd3f6dd7acf97679ca469bc7a"
+    },
+    "CMakeLists.txt": {
+      "before_sha256": "ae9f3e95d83e381d951db4e053fb3e4ab94eec3eaf1b88971567a816132a11ea",
+      "after_sha256": "de933b60c90d6514592f0208429ed475d27d9d38f345af6c34876fb8406eae1e"
+    },
+    "scripts/flat_reach_math_test.cpp": {
+      "before_sha256": null,
+      "after_sha256": "aae3b3e42a981f2736717c7bf4eea318857e0bb0d94aebceb6dcdb5c991eb697"
+    },
+    "scripts/flat_reach_runner_test.cpp": {
+      "before_sha256": null,
+      "after_sha256": "4a579054a0ec78cdec103c3d53a6cd10303f1cf42f72c5e51c300eb80c29a9a5"
+    },
+    "run_policy/m20_flat_reach70395.hpp": {
+      "before_sha256": null,
+      "after_sha256": "bd9466697a60b9de5209b4bb5f42efeac71baf8bcb2d8d4f1518869c5f669824"
+    },
+    "run_policy/m20_flat_reach_scan.hpp": {
+      "before_sha256": null,
+      "after_sha256": "e0b1651ad9081ee10eb67ba09b0564886a7c00653b4890b5ce58fec4deeb9237"
+    },
+    "run_policy/trained_execution_contract.hpp": {
+      "before_sha256": "f4b925653f63265a837b1c8c4017e53da2f16995578595d6761a9e47f70d5f29",
+      "after_sha256": "72ce2cb67377dba6e1982d30901499b8ca3b2962670300b04790a42854ac2eeb"
+    },
+    "run_policy/trained_model_contract.hpp": {
+      "before_sha256": "6939b8c8897668d25297b3d945fc901c54516051d93ec81e1292aeb936cd5588",
+      "after_sha256": "6939b8c8897668d25297b3d945fc901c54516051d93ec81e1292aeb936cd5588"
+    }
+  },
+  "processes_started": true,
+  "repair": "20261201 common ROI registration + operator-confirmed 2s perception grace",
+  "perception_loss_timeout_s": 2.0,
+  "source_timeout_s": 0.3,
+  "repair_source_edits": {
+    "run_policy/v11_source_identity.hpp": {
+      "before_sha256": "ca3f6525fc07892a83becd48f43fd7449afee32cd946814d3e1363727fd28245",
+      "after_sha256": "14e3c77ac3d58aaa1920ed767b98ba27ad27a081b6e10c976b890e72078ce572"
+    },
+    "run_policy/v11_observation_bundle.hpp": {
+      "before_sha256": "a22380555936e55ebf3aa55f4df481d30d787ca5c643158894e8f8318089d82a",
+      "after_sha256": "8d64d8ef5dc22e06b4e1776c124b0764a2cd95196edd98c4c0498bf8f0482a91"
+    },
+    "run_policy/v11_observation_store.hpp": {
+      "before_sha256": "37d474a9a363886601406b16329ee06f46bfa1b6d7dfa5d1dba86c7bb467df43",
+      "after_sha256": "ae81bb75bc8e3fdeb18a3296fc3b2c70eae42f8612fca0eba4b61a57904b0e86"
+    },
+    "run_policy/perception_grace_limits.hpp": {
+      "before_sha256": null,
+      "after_sha256": "8f0913a636ced195d1134ae274908655b794ff294ed413009ef83669782a0691"
+    },
+    "interface/robot/hardware/dds_interface.hpp": {
+      "before_sha256": "7cec7a446aa2bc79ae4cace43da759e411328c48435c24608e1579b9d4c08753",
+      "after_sha256": "bb3ac5f2bab5a4ffde4654d6a8557e60dbda99eab76d7ee6256062513baf723d"
+    },
+    "run_policy/m20_policy_runner.hpp": {
+      "before_sha256": "b44db43a48e7031d66f67a4f095cfed2c8d0b63e0efa1294c690e8472755af72",
+      "after_sha256": "8ea3759f1ffac7ab6c08123c8a5e0deca2744fbd49bc258034ebcbf81a5c8fb6"
+    },
+    "state_machine/state_machine_base.h": {
+      "before_sha256": "144b02e88aae401b68f6dbd0936d53128894e183c24ecddea71f7459dfc5a1fe",
+      "after_sha256": "d9ae2f6f650f6b2ac220c21ef58d4a92f310c0122201a087e8043561b53ae34a"
+    },
+    "run_policy/policy_alignment_trace.hpp": {
+      "before_sha256": "aba786fc55bb6da5fd8a40856bb7d21d144dfd8ccbdafbbce4df4c9031461996",
+      "after_sha256": "7bbecdfc2d58b3cf2a8db432cea84def603274540daf117565f6b95a2a45fac2"
+    },
+    "scripts/policy_alignment_check.cpp": {
+      "before_sha256": "1bd4621361deb87524434adf61733b1f3a9cceb61fc59cb592066b6b4505bd90",
+      "after_sha256": "fc9ccdd8b2133a685136d76ed3f9a5932661bf98b4629c04de8672da6dbefd08"
+    },
+    "CMakeLists.txt": {
+      "before_sha256": "de933b60c90d6514592f0208429ed475d27d9d38f345af6c34876fb8406eae1e",
+      "after_sha256": "870ee2a5c2329b0bdd0a7e34dfb370a18a09c0b98ea54f480322a3b1526ec885"
+    },
+    "scripts/perception_grace_test.cpp": {
+      "before_sha256": null,
+      "after_sha256": "fd3b0c5ec0d2d3b7599517a65cc03f5485ed1bb9adcf9b94ade261efc0dbe692"
+    },
+    "scripts/perception_grace_worker_test.cpp": {
+      "before_sha256": null,
+      "after_sha256": "45f6fd56d6df3bf4ce68beee2ba495ce9c7aea35430226e367e2a47d43fb5830"
+    },
+    "scripts/perception_grace_incident_replay.cpp": {
+      "before_sha256": null,
+      "after_sha256": "70e97e44b9218f2026ea56e597072b35d0c2c4a9e9e543e560e2b081d745acaa"
+    }
+  },
+  "perception_grace_revision": "bounded_loss_v1_flat_scan_lease",
+  "perception_grace_ledger_sha256": "f51cd9a3d3325244f3733bf39fb008dc3677ebd733d1e9382d034a999cc2dfc2",
+  "latest_no_motor_validation": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/speed150_20261201/no_motor_validation.log",
+  "running_pid": 188573,
+  "tmux": "aos70395_speed150_20261201_134023",
+  "latest_live_preflight_pass": true,
+  "latest_live_preflight_log": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/speed150_20261201/native_launch_20261201_134023.log",
+  "latest_startup_receipt": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/speed150_20261201/STARTED_SPEED150.json",
+  "speed150_source_edits": {
+    "interface/user_command/gamepad_speed_mapping.hpp": {
+      "before_sha256": "c9a4fdce694c6fe296159b4647aff70c862763ead4c361e846d10eeadbaca531",
+      "after_sha256": "b9a384d2bc3ee293d7a56373da02753903c3874f2e4a7bd7a35f1cea299cc7fa"
+    },
+    "scripts/gamepad_parse_test.cpp": {
+      "before_sha256": "cde6e374ed83bfa1d16c3e5715963a3809ccdaaa910edfe4a3199859864d3ae9",
+      "after_sha256": "fec4ab1c3674000502e0310f64250de586d8c19ca7c730dd900f151190fccf21"
+    }
+  }
+}

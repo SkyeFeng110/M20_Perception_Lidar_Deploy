@@ -1,0 +1,68 @@
+seed: 42
+device: cuda:0
+num_steps_per_env: 24
+max_iterations: 96
+empirical_normalization: false
+obs_groups: {}
+clip_actions: 100
+check_for_nan: true
+save_interval: 24
+experiment_name: M20-V11-Quiet-Landing-Nonflat-Imitation
+run_name: high_speed_flat_from70300_pilot
+logger: tensorboard
+neptune_project: isaaclab
+wandb_project: isaaclab
+resume: true
+load_run: null
+load_checkpoint: /home/ubuntu/cyq_shixi_projects/m20_pro_silence-v1/m20_perception_lidar_rl/logs/rsl_rl/M20-V11-Quiet-Landing-Nonflat-Imitation/2026-11-30_14-34-00_nonflat_imitation_from68000/model_70300.pt
+class_name: rl_training.v11_quiet_runner:V11QuietRunner
+actor: {}
+critic: {}
+algorithm:
+  class_name: PPO
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 1.0e-06
+  schedule: fixed
+  gamma: 0.99
+  lam: 0.95
+  entropy_coef: 0.0
+  desired_kl: 0.01
+  max_grad_norm: 1.0
+  optimizer: adam
+  value_loss_coef: 1.0
+  use_clipped_value_loss: true
+  clip_param: 0.1
+  normalize_advantage_per_mini_batch: false
+  share_cnn_encoders: false
+  rnd_cfg: null
+  symmetry_cfg: null
+policy:
+  class_name: V11ContinuousActorCritic
+  init_noise_std: 0.03
+  noise_std_type: log
+  state_dependent_std: false
+  actor_obs_normalization: false
+  critic_obs_normalization: false
+  actor_hidden_dims:
+  - 512
+  - 256
+  - 128
+  critic_hidden_dims:
+  - 512
+  - 256
+  - 128
+  activation: elu
+quiet_teacher_onnx: /home/ubuntu/cyq_shixi_projects/m20_pro_silence-v1/onnx/10151515_20000.onnx
+quiet_teacher_sha256: b5fc3e04e8609a83ce4891e1b7afc19057703e007f83ec87917a7c178ad836a7
+quiet_actor_warmup_iterations: 50
+quiet_reward_ramp_iterations: 100
+quiet_teacher_weight: 1.0
+quiet_touchdown_teacher_scale: 0.25
+quiet_freeze_std: true
+quiet_init_std: 0.03
+quiet_learning_rate: 1.0e-06
+quiet_hipx_tolerance: 0.02
+quiet_leg_tolerance: 0.03
+quiet_wheel_tolerance: 0.25
+quiet_imitate_nonflat_only: true

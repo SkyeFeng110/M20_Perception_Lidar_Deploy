@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "robot": "1515",
+  "recorded_at": "2026-12-01T15:45:29.827644+08:00",
+  "status": "aos_and_gos_running_r1_timer_fix",
+  "model": 70395,
+  "model_variant": "flat_high_speed_supplied_config_native120_roi_grace2_speed150_r1timefix",
+  "source_checkpoint": "/home/arcus/deeprobotics_m20_rl/M20_Perception_Lidar_RL/mujoco_validation/train_models/params_70395/model_70395_flat_high_speed.pt",
+  "source_checkpoint_sha256": "efafb7e5e17d2208e148d346a02ccac65bb6444595e5774cca29ace1bf83084f",
+  "aos": {
+    "robot": "1515",
+    "recorded_at": "2026-12-01T15:46:18.905917+08:00",
+    "status": "aos_running_r1_timer_fix",
+    "official_fix_commit": "2367375f922f2a739f7b578849ae2affd4d8660d",
+    "elf_sha256": "3390beb8f4d0e9e2c0f1778025027de8eace5c898d6293fc9b9399b28a4e9df4",
+    "model_sha256": "fe9050297f9da7e2507200148da9dd12049476713ccdf64bcdd38c74e2aad9de",
+    "source_edits": {
+      "state_machine/quadruped_wheel/liedown_state.hpp": {
+        "before_sha256": "158aaedbdc3722ed1ae206d1e9481afcb3023fc4afa75074a4b6742e19fae737",
+        "after_sha256": "bc23e99cc7a872d5098a574b44ea4ae236442c9b90a56a6bb46d3620cfa4ad7d"
+      },
+      "state_machine/quadruped_wheel/joint_damping_state.hpp": {
+        "before_sha256": "11921c475fd9a3b3ff3b7f139c436dd10aa0758a947fb10ded3c1e3f5202ce20",
+        "after_sha256": "584cbc0a8702cf492e9a694370c2baf24fd6733cc427a8a11be658e9f11b3ac5"
+      },
+      "state_machine/quadruped_wheel/standup_state.hpp": {
+        "before_sha256": "4cab05f10aaffc460fc719e11712c2e16818dc78ae96d31b01a2750144371639",
+        "after_sha256": "81b7a0f144959a4ea0e2acc6d1e105c157bd234507ce64c0a46c840ee3f02eb2"
+      }
+    },
+    "no_motor_checks": 12,
+    "previous_aos_pid": 188573,
+    "forward_full_stick_m_s": 1.5,
+    "yaw_limit_rad_s": 0.6,
+    "source_freshness_s": 0.3,
+    "total_source_age_limit_s": 2.0,
+    "controller_started": true,
+    "physical_r1_validation": "not_performed",
+    "movement_keys_sent_by_agent": false,
+    "workspace": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201",
+    "release": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/releases/aos70395_roi_grace2",
+    "build_log": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/r1_timefix_20261201/build.log",
+    "no_motor_validation_log": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/r1_timefix_20261201/no_motor_validation.log",
+    "pid": 335335,
+    "tmux": "aos70395_r1fix_20261201_154223",
+    "log": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/r1_timefix_20261201/native_launch_20261201_154223.log",
+    "alignment_trace": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/r1_timefix_20261201/alignment_20261201_154223.jsonl",
+    "cpu_affinity": [
+      6,
+      7
+    ],
+    "observed_target_mode": 2,
+    "observed_axis_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "live_preflight": {
+      "passed": true,
+      "received": 999,
+      "accepted": 999,
+      "terrain_packets": 999,
+      "health_checks": 9581,
+      "passive_gamepad_packets": 41
+    },
+    "post_start_terrain": {
+      "passed": true,
+      "elapsed_s": 20.00883327500196,
+      "publishers": 1,
+      "counts": {
+        "received": 1001,
+        "valid": 1001,
+        "source_valid": 1001,
+        "terrain_channel": 1001,
+        "complete": 0,
+        "flat": 0
+      },
+      "observed_cells_min": 0,
+      "observed_cells_max": 11,
+      "source_age_max_s": 0.14277195930480957,
+      "motor_commands": 0
+    },
+    "release_checksums_verified_after_recording": true
+  },
+  "gos_registration_elf_sha256": "b8046a0b8a47d12c53960436da59863d748edbe9c727daeb492c2186776a7dcb",
+  "configuration": {
+    "forward_full_stick_m_s": 1.5,
+    "forward_half_stick_m_s": 0.75,
+    "side_limit_m_s": 0.5,
+    "yaw_limit_rad_s": 0.6,
+    "P95_threshold_m": 0.5,
+    "source_freshness_s": 0.3,
+    "total_source_age_limit_s": 2.0,
+    "common_roi_quality": true,
+    "minimum_common_roi_fraction": 0.8
+  },
+  "historical_fix_audit": "repairs/70395_roi_grace2_20261201/HISTORICAL_FIX_AUDIT.md",
+  "R1_fix": "official commit 2367375f922f2a739f7b578849ae2affd4d8660d",
+  "hardware_R1_validation": "not_performed",
+  "movement_keys_sent_by_agent": false,
+  "report": "UPDATE_70395_R1_TIMEFIX_20261201.md"
+}

@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest
+# Use the RSL-RL API that provides rsl_rl.models.MLPModel (5.0.1 exercised).
+rsl-rl-lib==5.0.1
+tensordict

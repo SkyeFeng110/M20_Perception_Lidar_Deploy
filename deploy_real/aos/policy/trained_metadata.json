@@ -1,0 +1,20 @@
+{
+  "action_scale": "0.125,0.25,0.25,0.125,0.25,0.25,0.125,0.25,0.25,0.125,0.25,0.25,5,5,5,5",
+  "base_link_name": "base_link",
+  "checkpoint_path": "/home/arcus/deeprobotics_m20_rl/M20_Perception_Lidar_RL/mujoco_validation/train_models/params_70395/model_70395_flat_high_speed.pt",
+  "default_joint_pos": "0,-0.6000000238,1,0,-0.6000000238,1,0,0.6000000238,-1,0,0.6000000238,-1,0,0,0,0",
+  "joint_damping": "2,2,2,2,2,2,2,2,2,2,2,2,0.6000000238,0.6000000238,0.6000000238,0.6000000238",
+  "joint_names": "fl_hipx_joint,fl_hipy_joint,fl_knee_joint,fr_hipx_joint,fr_hipy_joint,fr_knee_joint,hl_hipx_joint,hl_hipy_joint,hl_knee_joint,hr_hipx_joint,hr_hipy_joint,hr_knee_joint,fl_wheel_joint,fr_wheel_joint,hl_wheel_joint,hr_wheel_joint",
+  "joint_stiffness": "80,80,80,80,80,80,80,80,80,80,80,80,0,0,0,0",
+  "m20_feature_contract": "v11_signed_edges_v2",
+  "checkpoint_sha256": "efafb7e5e17d2208e148d346a02ccac65bb6444595e5774cca29ace1bf83084f",
+  "m20_checkpoint_iteration": "70395",
+  "m20_baseline_onnx_sha256": "3c3464032b21c92b713d0bf3dbe85b79eb0b568d79f18748e412031557c79cbe",
+  "m20_export_method": "supplied_original_config_actor_tensor_replacement",
+  "m20_training_config_sha256": "6eddecea5afaf96bedc62f5bd9e0d4cd7cd0282d251801ee6ebc0ff07ffc65a6",
+  "m20_agent_config_sha256": "c9f987a1fcc7450d7f808309df609b20e7db4c532e677cd413e9ee8d59395cb5",
+  "m20_history_convention": "rl_training.tasks.manager_based.locomotion.velocity.mdp.flat_reach_action:executed_last_action",
+  "m20_config_origin": "supplied_params_70395",
+  "m20_original_training_config_available": "true",
+  "m20_joint_position_action_class": "rl_training.tasks.manager_based.locomotion.velocity.mdp.flat_reach_action:FlatReachPositionAction"
+}

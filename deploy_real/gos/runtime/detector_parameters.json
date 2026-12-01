@@ -1,0 +1,50 @@
+{
+  "detector": {
+    "angle_resolution": 1.0,
+    "ground_height_buffer": 0.05,
+    "initialization_range": 0.5,
+    "max_stair_curvature": 0.55,
+    "max_stair_depth": 0.45,
+    "max_stair_height": 0.3,
+    "min_stair_count": 2,
+    "min_stair_depth": 0.15,
+    "min_stair_height": 0.11,
+    "robot_height": 0.54,
+    "stair_slope_max": 1.22,
+    "stair_slope_min": 0.35,
+    "use_ramp_detection": true
+  },
+  "line": {
+    "bearing_variance": 0.0001,
+    "least_sq_angle_thresh": 0.05,
+    "least_sq_radius_thresh": 0.075,
+    "max_line_gap": 0.2,
+    "max_range": 5.0,
+    "min_line_points": 7,
+    "min_range": 0.1,
+    "min_split_distance": 0.2,
+    "outlier_distance": 0.2,
+    "range_variance": 0.001,
+    "z_variance": 0.0004
+  },
+  "pointcloud": {
+    "leaf_size": 0.02,
+    "max_range_x": 4.0,
+    "max_range_y": 4.0,
+    "max_range_z": 1.5,
+    "min_range_x": -4.0,
+    "min_range_y": -4.0,
+    "min_range_z": -2.5,
+    "preserve_input_density": true
+  },
+  "ground_anchor": {
+    "enabled": true,
+    "allow_low_posture_bootstrap": true,
+    "min_x_m": -1.9,
+    "max_x_m": 1.9,
+    "half_width_m": 0.65,
+    "seed_max_x_m": 0.15,
+    "max_pose_step_m": 0.3,
+    "max_yaw_step_rad": 0.6
+  }
+}

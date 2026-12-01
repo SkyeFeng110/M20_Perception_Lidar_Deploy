@@ -1,0 +1,35 @@
+{
+  "robot": "1515",
+  "recorded_at": "2026-12-01T15:41:22.077492+08:00",
+  "status": "r1_timer_fix_deployed_built_no_motor_validated",
+  "official_fix_commit": "2367375f922f2a739f7b578849ae2affd4d8660d",
+  "elf_sha256": "3390beb8f4d0e9e2c0f1778025027de8eace5c898d6293fc9b9399b28a4e9df4",
+  "model_sha256": "fe9050297f9da7e2507200148da9dd12049476713ccdf64bcdd38c74e2aad9de",
+  "source_edits": {
+    "state_machine/quadruped_wheel/liedown_state.hpp": {
+      "before_sha256": "158aaedbdc3722ed1ae206d1e9481afcb3023fc4afa75074a4b6742e19fae737",
+      "after_sha256": "bc23e99cc7a872d5098a574b44ea4ae236442c9b90a56a6bb46d3620cfa4ad7d"
+    },
+    "state_machine/quadruped_wheel/joint_damping_state.hpp": {
+      "before_sha256": "11921c475fd9a3b3ff3b7f139c436dd10aa0758a947fb10ded3c1e3f5202ce20",
+      "after_sha256": "584cbc0a8702cf492e9a694370c2baf24fd6733cc427a8a11be658e9f11b3ac5"
+    },
+    "state_machine/quadruped_wheel/standup_state.hpp": {
+      "before_sha256": "4cab05f10aaffc460fc719e11712c2e16818dc78ae96d31b01a2750144371639",
+      "after_sha256": "81b7a0f144959a4ea0e2acc6d1e105c157bd234507ce64c0a46c840ee3f02eb2"
+    }
+  },
+  "no_motor_checks": 12,
+  "previous_aos_pid": 188573,
+  "forward_full_stick_m_s": 1.5,
+  "yaw_limit_rad_s": 0.6,
+  "source_freshness_s": 0.3,
+  "total_source_age_limit_s": 2.0,
+  "controller_started": false,
+  "physical_r1_validation": "not_performed",
+  "movement_keys_sent_by_agent": false,
+  "workspace": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201",
+  "release": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/releases/aos70395_roi_grace2",
+  "build_log": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/r1_timefix_20261201/build.log",
+  "no_motor_validation_log": "/home/user/m20_native_releases/model70395_roi_grace2_1515_20261201/artifacts/r1_timefix_20261201/no_motor_validation.log"
+}

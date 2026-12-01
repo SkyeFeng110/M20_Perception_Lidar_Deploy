@@ -1,0 +1,16 @@
+{
+  "wall_s": 1796036661.0954187,
+  "source_stamp_s": 1796036661.049977,
+  "matched": 6663,
+  "forwarded": 6642,
+  "decision": "ok",
+  "quality_ok": true,
+  "residual_neighbour_count": 128,
+  "residual_neighbour_fraction": 1.0,
+  "p95_m": 0.03687824308872223,
+  "position": [
+    -2.857229232788086,
+    -4.0130438804626465,
+    0.453341007232666
+  ]
+}

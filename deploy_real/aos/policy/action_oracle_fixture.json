@@ -1,0 +1,13 @@
+{
+  "source_sha256": {
+    "flat_reach.py": "44627130ca2bae167112273073820f9565df7f552884f1ff5161359e111e9b2c",
+    "flat_reach_action.py": "76deef7ce2adb6076ff5cc7fb1b9c8adf2be18d7f6ffafbabfa492b257a1cab5"
+  },
+  "oracle": "unmodified supplied FlatReachPositionAction/FlatReachLimiter/executed_last_action",
+  "base_term_harness": "IsaacLab scale/default offset/target clip with configured float32 tensors",
+  "source_cases": 1024,
+  "sequential_cases": 128,
+  "wheel_zero_command_stop": false,
+  "history": "executed leg action and raw wheel action",
+  "limits_source": "local M20 USD hard stops; source asset path recorded separately"
+}

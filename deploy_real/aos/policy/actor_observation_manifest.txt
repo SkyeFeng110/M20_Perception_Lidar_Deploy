@@ -1,0 +1,2 @@
+M20 actor: 63 dimensions; angular velocity, gravity, command, relative joint position, joint velocity, executed action history, B1/H1/D1/B2/H2/D2.
+See supplied training_params/env.yaml for scales, clipping and custom action semantics.
